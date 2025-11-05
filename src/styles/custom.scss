@@ -1,0 +1,62 @@
+@use './builds/variables.scss' as *;
+@use './builds/atoms.scss' as *;
+
+//components
+@use './components/header.scss' as *;
+
+
+
+/*--Typography--*/
+@font-face {
+    font-family: 'Outfit';
+    src: url('./fonts/Outfit-Light.ttf') format('truetype');
+    font-weight: 300;
+}
+@font-face {
+	font-family: 'Outfit';
+	src: url('./fonts/Outfit-Regular.ttf') format('truetype');
+	font-weight: 400;
+}
+@font-face {
+    font-family: 'Outfit';
+    src: url('./fonts/Outfit-Medium.ttf') format('truetype');
+    font-weight: 500;
+}
+@font-face {
+    font-family: 'Outfit';
+    src: url('./fonts/Outfit-Bold.ttf') format('truetype');
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'Raleway';
+    src: url('./fonts/Raleway-Light.ttf') format('truetype');
+    font-weight: 300;
+}
+@font-face {
+	font-family: 'Raleway';
+	src: url('./fonts/Outfit-Regular.ttf') format('truetype');
+	font-weight: 400;
+}
+@font-face {
+    font-family: 'Raleway';
+    src: url('./fonts/Raleway-Medium.ttf') format('truetype');
+    font-weight: 500;
+}
+@font-face {
+    font-family: 'Raleway';
+    src: url('./fonts/Raleway-Bold.ttf') format('truetype');
+    font-weight: 700;
+}
+
+body {
+    font-family: 'Outfit';
+    font-weight: 500;
+    margin: 0;
+    padding: 0;
+    background: $orange97;
+ }
+
+ h1, h2, h3, h4, h5, h6 {
+    font-family: 'Raleway';
+ }
